@@ -36,5 +36,6 @@ helmut.cloud is made for everyone who needs to break data isolation between apps
 
 helmut.cloud is data agnostic. The options how to use helmut.cloud are literally innumerable: You decide what data to use, and how. If you are a technical specialist, an administrator, developer or  systems integrator, you will quickly find the solutions for some of the challenges of your daily business here.
 
+## License
 
-
+Documentation: [CC-BY-4.0](LICENSE). Code samples: MIT. "helmut.cloud" is a trademark of MoovIT; see [TRADEMARKS.md](TRADEMARKS.md).
