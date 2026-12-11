@@ -77,3 +77,13 @@
 ## Changelog
 
 * [🎉 Changelog](changelog/changelog.md)
+
+## Self-hosting
+
+* [Self-hosting helmut.cloud](self-hosting/README.md)
+  * [Architecture](self-hosting/architecture.md)
+  * [System requirements](self-hosting/system-requirements.md)
+  * [Installation](self-hosting/installation.md)
+  * [Configuration reference](self-hosting/configuration.md)
+  * [Upgrades](self-hosting/upgrades.md)
+  * [Operations and responsibilities](self-hosting/operations.md)
